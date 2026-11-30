@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Extra Eyes — Bedtime Stories, Sleep Sounds &amp; Nearby Baby Monitor</title>
   <meta name="description" content="Bedtime stories and books for kids of all ages. Listen free without an account or tracking. The optional 7-day trial ends without a charge.">
-  <meta name="theme-color" content="#fbf6eb">
+  <meta name="theme-color" content="#202035">
   <meta property="og:title" content="Extra Eyes — Bedtime Stories, Sleep Sounds &amp; Nearby Baby Monitor">
   <meta property="og:description" content="Bedtime stories and books for kids of all ages. Listen free without an account or tracking. The optional 7-day trial ends without a charge.">
   <meta property="og:image" content="https://jpowerss.github.io/extraeyes.github.io/assets/story-night.webp">
@@ -21,29 +21,84 @@
 </div></header>
 
 <main id="main">
-  <section class="hero wrap" aria-labelledby="hero-title">
-    <div class="hero-copy">
-      <p class="kicker"><span class="night-mark" aria-hidden="true"></span> For iPhone &amp; iPad</p>
-      <h1 id="hero-title">One more<br><em>story.</em></h1>
-      <p class="intro">From a first nursery rhyme to a favorite book read aloud, there’s a bedtime story for kids of every age. Listen without signing in. We never track what your family reads or sell your data.</p>
-      <div class="actions"><a class="store-badge" href="https://apps.apple.com/app/id6760570046"><img src="assets/app-store.svg" width="150" height="50" alt="Download on the App Store"></a><a class="textlink" href="#bedtime">Explore bedtime</a></div>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="cover">
+      <img src="assets/story-night.webp" srcset="assets/story-night-small.webp 750w, assets/story-night.webp 1350w" sizes="(max-width: 760px) 100vw, 66vw" width="1350" height="900" fetchpriority="high" alt="A paper fox reads beneath a crescent moon in a quiet forest.">
     </div>
-    <div class="cover"><img src="assets/story-night.webp" srcset="assets/story-night-small.webp 750w, assets/story-night.webp 1350w" sizes="(max-width: 760px) 94vw, 58vw" width="1350" height="900" fetchpriority="high" alt="A little paper fox reads an open book beneath a golden crescent moon."></div>
+    <div class="wrap hero-inner"><div class="hero-copy">
+      <p class="kicker">Bedtime for iPhone &amp; iPad</p>
+      <h1 id="hero-title">One more<br> <em>story.</em></h1>
+      <p class="intro">From a first nursery rhyme to a well-loved book, there’s a bedtime story for kids of every age. Listen together without signing in.</p>
+      <div class="actions"><a class="listen-link" href="#bedtime"><span aria-hidden="true"></span>Hear Emma read</a><a class="store-badge" href="https://apps.apple.com/app/id6760570046"><img src="assets/app-store.svg" width="150" height="50" alt="Download on the App Store"></a></div>
+    </div></div>
   </section>
   <div class="included"><ul class="wrap facts">
-    <li><a href="#bedtime">Free bedtime library</a></li>
-    <li><a href="#privacy">No accounts or tracking</a></li>
+    <li><a href="#bedtime">12 free stories</a></li>
+    <li><a href="#privacy">No tracking or data sales</a></li>
     <li><a href="#access">No monthly fees</a></li>
   </ul></div>
-  <section id="bedtime" class="library"><div class="wrap library-inner">
-    <div class="library-heading"><p class="kicker">The bedtime library</p><h2>What shall we read?</h2></div>
-    <div class="scene-nav" aria-label="Explore app screens"><a href="#panel-stories" id="tab-stories">Stories</a><a href="#panel-playlist" id="tab-playlist">Playlists</a><a href="#panel-sounds" id="tab-sounds">Sounds</a></div>
+  <section id="bedtime" class="shelf wrap" aria-labelledby="shelf-title">
+    <header class="shelf-heading">
+      <div><p class="kicker">Read by Emma</p><h2 id="shelf-title">Pick tonight’s story.</h2></div>
+      <p>Press play to hear the opening. In the app, Emma’s readings come ready to play, even when you’re away from Wi-Fi.</p>
+    </header>
+    <div class="books">
+      <article class="sample sample-twinkle" aria-labelledby="book-twinkle">
+        <div class="jacket">
+          <img src="assets/book-twinkle.webp" width="666" height="670" alt="" loading="lazy">
+          <div class="jacket-type"><h3 id="book-twinkle">Twinkle, Twinkle, Little Star</h3><p>Jane Taylor</p></div>
+        </div>
+        <div class="sample-meta"><span>Nursery rhyme</span><span>14-second sample</span></div>
+        <audio controls preload="none" aria-label="Hear Emma read Twinkle, Twinkle, Little Star" src="assets/emma-twinkle.mp3">
+          <a href="assets/emma-twinkle.mp3">Listen to Twinkle, Twinkle, Little Star</a>
+        </audio>
+        <details class="transcript"><summary>Read the excerpt<span class="sr-only"> from Twinkle, Twinkle, Little Star</span></summary>
+          <p>Twinkle, twinkle, little star, How I wonder what you are! Up above the world so high, Like a diamond in the sky.</p>
+          <p>When the blazing sun is gone, When he nothing shines upon, Then you show your little light, Twinkle, twinkle, all the night.</p>
+        </details>
+      </article>
+      <article class="sample sample-tiggy" aria-labelledby="book-tiggy">
+        <div class="jacket">
+          <img src="assets/book-tiggy.webp" width="666" height="670" alt="" loading="lazy">
+          <div class="jacket-type"><h3 id="book-tiggy">The Tale of Mrs. Tiggy-Winkle</h3><p>Beatrix Potter</p></div>
+        </div>
+        <div class="sample-meta"><span>Woodland tale</span><span>41-second sample</span></div>
+        <audio controls preload="none" aria-label="Hear Emma read The Tale of Mrs. Tiggy-Winkle" src="assets/emma-tiggy.mp3">
+          <a href="assets/emma-tiggy.mp3">Listen to The Tale of Mrs. Tiggy-Winkle</a>
+        </audio>
+        <details class="transcript"><summary>Read the excerpt<span class="sr-only"> from The Tale of Mrs. Tiggy-Winkle</span></summary>
+          <p>Once upon a time there was a little girl called Lucie, who lived at a farm called Little-town. She was a good little girl, only her pocket-handkerchiefs had a way of getting lost.</p>
+          <p>One day Lucie came into the farmyard, looking sad. “I’ve lost my pocket-handkins,” she said. “Three handkins and a pinny.” Those were her handkerchiefs and her little apron.</p>
+          <p>“Have you seen them, Tabby Kitten?” But the Kitten went on washing her white paws. So Lucie asked Sally Henny-penny, the speckled hen, but she ran into the barn, clucking, “I go barefoot, barefoot, barefoot.”</p>
+          <p>Then Lucie asked Cock Robin. He looked sideways at her with his bright black eye, and flew over the stile and away. A stile is a set of little steps over a wall.</p>
+        </details>
+      </article>
+      <article class="sample sample-windows" aria-labelledby="book-windows">
+        <div class="jacket">
+          <img src="assets/book-windows.webp" width="666" height="670" alt="" loading="lazy">
+          <div class="jacket-type"><h3 id="book-windows">The Golden Windows</h3><p>Laura E. Richards</p></div>
+        </div>
+        <div class="sample-meta"><span>Fable</span><span>27-second sample</span></div>
+        <audio controls preload="none" aria-label="Hear Emma read The Golden Windows" src="assets/emma-windows.mp3">
+          <a href="assets/emma-windows.mp3">Listen to The Golden Windows</a>
+        </audio>
+        <details class="transcript"><summary>Read the excerpt<span class="sr-only"> from The Golden Windows</span></summary>
+          <p>All day long, the little boy helped on the farm, in the field and the barn and the shed. But at sunset there came an hour that was all his own.</p>
+          <p>Then he would climb a hill and look across at another hill, far away. There stood a house with windows of gold and diamonds. They shone so brightly, the boy had to blink.</p>
+          <p>When the sun went down, the shining stopped, and it looked like any other farmhouse. The boy thought the people there must close their shutters at suppertime. So he went in to his own supper, and then to bed.</p>
+        </details>
+      </article>
+    </div>
+  </section>
+  <section class="library" id="routine" aria-labelledby="routine-title"><div class="wrap library-inner">
+    <div class="library-heading"><p class="kicker">Inside the app</p><h2 id="routine-title">Make it your bedtime.</h2></div>
+    <div class="scene-nav" aria-label="Explore app screens"><a href="#panel-stories" id="tab-stories">Family voices</a><a href="#panel-playlist" id="tab-playlist">Playlists</a><a href="#panel-sounds" id="tab-sounds">Sounds</a></div>
     <div class="scenes"><article class="scene scene-stories" id="panel-stories">
-  <div class="scene-copy"><h3>Let Emma read tonight.</h3><p>Recite “Twinkle, Twinkle, Little Star” together, or settle in for “The Tale of Mrs. Tiggy-Winkle.” Emma reads each one aloud. Her recordings come with the app, ready for bedtime even away from home.</p></div>
+  <div class="scene-copy"><h3>Keep the way Grandpa tells it.</h3><p>In Sleep Stories, choose “Record a reading” and hand him the phone. Save his telling for the next sleepover. The recorder is included with the free trial and Lifetime Access.</p></div>
   <div class="stage" aria-label="App preview"><div class="orbit" aria-hidden="true"></div><img class="screen" src="assets/stories.webp" width="564" height="1226" alt="The Extra Eyes story player showing The Contented Earthworms, narration, and playback controls." loading="lazy"></div>
 </article>
 <article class="scene scene-playlist" id="panel-playlist">
-  <div class="scene-copy"><h3>Leave room for an encore.</h3><p>Put favorites in the order your child asks for them. Choose a sleep sound to follow the last word, or save a family member’s reading with full access.</p></div>
+  <div class="scene-copy"><h3>Leave room for an encore.</h3><p>Put favorites in the order your child asks for them. Choose a sleep sound to follow the last word. Tomorrow night, their playlist will be ready in the same order.</p></div>
   <div class="stage" aria-label="App preview"><div class="orbit" aria-hidden="true"></div><img class="screen" src="assets/playlist.webp" width="564" height="1226" alt="The bedtime playlist with three stories in order and a Play playlist button." loading="lazy"></div>
 </article>
 <article class="scene scene-sounds" id="panel-sounds">
@@ -56,17 +111,18 @@
     <div><p class="kicker">Family privacy</p><h2 id="privacy-heading">Who sees what<br>we read?</h2>
       <p>Extra Eyes doesn’t collect or sell personal data. There’s no family account, advertising, or analytics. Your device remembers your favorites so you can find them again tomorrow.</p>
       <h3>And the nearby monitor?</h3>
-      <p>Live audio and video are encrypted end to end between the Camera and Viewer on your local network. The app never records the live feed. Use it for short check-ins while you’re nearby and supervising.</p>
+      <p>Pair two nearby iPhones or iPads on the same Wi-Fi. One is the Camera, the other the Viewer. Live audio and video are encrypted end to end on that connection. The app never records the feed. Use it for short check-ins while you’re nearby and supervising.</p>
       <div class="privacy-links"><a class="textlink" href="privacy-policy.html">Read the privacy policy</a><a class="textlink" href="support.html#pairing">Pair two devices</a></div>
     </div>
   </div></section>
-  <section id="access" class="access"><div class="wrap access-grid">
-    <div><p class="kicker">Pricing</p><h2>Start with a<br><em>free story.</em></h2><a class="store-badge" href="https://apps.apple.com/app/id6760570046"><img src="assets/app-store.svg" width="150" height="50" alt="Download on the App Store"></a><p class="fine">Requires iOS 26 or iPadOS 26 or later.</p></div>
+  <section id="access" class="access" aria-labelledby="access-title"><div class="wrap">
+    <header class="pricing-heading"><p class="kicker">Pricing</p><h2 id="access-title">Start with a free story.</h2></header>
     <div class="plans">
-      <div><h3>The free library</h3><p>Enjoy 12 narrated stories and 38 sleep sounds on one device. You can use them every night without starting a trial.</p></div>
-      <div><h3>7 days to try everything</h3><p>Choose the free trial during monitor setup. Your seven days begin with your first paired monitoring session. <strong>It ends automatically. No charge and nothing to cancel.</strong> You can keep using the free library afterward.</p></div>
-      <div><h3>Lifetime Access</h3><p>Pay once for all 85 titles, the reading recorder, and nearby monitoring. There are no monthly fees. It’s $9.99 in the US. The App Store shows your local price before you buy.</p></div>
+      <article><h3>The free library</h3><p class="price">Free</p><p>Enjoy 12 narrated titles and all 38 built-in sleep sounds on one device. Keep listening as long as you like.</p></article>
+      <article><h3>Optional free trial</h3><p class="price">7 days</p><p>Choose the trial during monitor setup. It starts with your first paired monitoring session and includes full access.</p><p><strong>It ends without a charge. There’s nothing to cancel.</strong></p></article>
+      <article><h3>Lifetime Access</h3><p class="price">$9.99 <small>US, once</small></p><p>Unlock all 85 narrated titles, the reading recorder, and nearby monitoring. No monthly fees. The App Store shows your local price.</p></article>
     </div>
+    <div class="download-row"><a class="store-badge" href="https://apps.apple.com/app/id6760570046"><img src="assets/app-store.svg" width="150" height="50" alt="Download on the App Store"></a><p>For iPhone and iPad running iOS 26 or iPadOS 26 or later.</p></div>
   </div></section>
 </main>
 <script src="bedtime.js" defer></script>

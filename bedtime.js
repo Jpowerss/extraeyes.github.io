@@ -39,3 +39,12 @@ tabs.forEach((tab, index) => {
 });
 show(Math.max(0, tabs.findIndex(tab => tab.hash === location.hash)));
 library.classList.add("enhanced");
+
+const samples = [...document.querySelectorAll(".sample audio")];
+samples.forEach(sample => {
+  sample.addEventListener("play", () => {
+    for (const other of samples) {
+      if (other !== sample && !other.paused) other.pause();
+    }
+  });
+});
