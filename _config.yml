@@ -1,0 +1,6 @@
+# GitHub Pages builds this repository with Jekyll.
+# Keep working files out of the published site. Folders that start with an underscore
+# (such as _source, which holds the full-size image and font masters) are never published.
+exclude:
+  - docs
+  - README.md
