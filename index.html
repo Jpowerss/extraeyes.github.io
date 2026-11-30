@@ -1,151 +1,70 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Extra Eyes — Bedtime Stories, Sleep Sounds &amp; Nearby Baby Monitor</title>
-    <meta name="description" content="Play bedtime stories and sleep sounds on one iPhone or iPad. Pair two nearby devices for a private baby monitor on your local network.">
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background: linear-gradient(180deg, #1A1F38 0%, #0D1429 100%);
-            color: #fff;
-            min-height: 100vh;
-            line-height: 1.6;
-        }
-        .container { max-width: 680px; margin: 0 auto; padding: 48px 24px; }
-
-        /* Hero */
-        .hero { text-align: center; padding: 40px 0 48px; }
-        .hero img { width: 100px; height: 100px; border-radius: 22px; margin-bottom: 24px; }
-        .hero h1 { font-size: 2.2em; font-weight: 700; margin-bottom: 8px; }
-        .hero .tagline { font-size: 1.1em; color: rgba(255,255,255,0.55); margin-bottom: 32px; }
-        .app-store-badge {
-            display: inline-block;
-            background: #fff;
-            color: #000;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 1em;
-            padding: 14px 32px;
-            border-radius: 12px;
-            transition: opacity 0.2s;
-        }
-        .app-store-badge:hover { opacity: 0.85; }
-
-        /* Features */
-        .features { padding: 32px 0; }
-        .feature {
-            display: flex;
-            align-items: flex-start;
-            gap: 16px;
-            padding: 20px;
-            margin-bottom: 12px;
-            background: rgba(255,255,255,0.04);
-            border: 1px solid rgba(255,255,255,0.07);
-            border-radius: 14px;
-        }
-        .feature-icon {
-            font-size: 28px;
-            flex-shrink: 0;
-            width: 44px;
-            text-align: center;
-        }
-        .feature h2 { font-size: 1em; font-weight: 600; margin-bottom: 4px; color: #FFF0C7; }
-        .feature p { font-size: 0.9em; color: rgba(255,255,255,0.72); }
-
-        /* Pricing */
-        .pricing {
-            text-align: center;
-            padding: 40px 0;
-            border-top: 1px solid rgba(255,255,255,0.06);
-        }
-        .pricing h2 { font-size: 1.4em; margin-bottom: 8px; }
-        .pricing .price { font-size: 2em; font-weight: 700; color: #FFF0C7; margin: 12px 0; }
-        .pricing .price-note { font-size: 0.9em; color: rgba(255,255,255,0.72); }
-        .pricing .price-note + .price-note { margin-top: 12px; }
-
-        /* Footer */
-        .footer {
-            text-align: center;
-            padding: 32px 0;
-            border-top: 1px solid rgba(255,255,255,0.06);
-            font-size: 0.85em;
-            color: rgba(255,255,255,0.3);
-        }
-        .footer a { color: rgba(255,255,255,0.4); text-decoration: none; margin: 0 10px; }
-        .footer a:hover { color: rgba(255,255,255,0.6); }
-        .footer .contact { margin-top: 12px; }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Extra Eyes — Bedtime Stories, Sleep Sounds &amp; Nearby Baby Monitor</title>
+  <meta name="description" content="Play a favorite bedtime story, settle in with sleep sounds, and check in from the next room with Extra Eyes for iPhone and iPad.">
+  <meta name="theme-color" content="#fbf6eb">
+  <meta property="og:title" content="Extra Eyes — Bedtime Stories, Sleep Sounds &amp; Nearby Baby Monitor">
+  <meta property="og:description" content="Play a favorite bedtime story, settle in with sleep sounds, and check in from the next room with Extra Eyes for iPhone and iPad.">
+  <meta property="og:image" content="https://jpowerss.github.io/extraeyes.github.io/assets/story-night.webp">
+  <link rel="icon" href="assets/owl.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
-    <div class="container">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap bar">
+  <a href="./" class="brand" aria-label="Extra Eyes home"><img src="assets/owl.png" width="38" height="38" alt=""><span>Extra Eyes</span></a>
+  <nav aria-label="Main"><a href="#bedtime">Bedtime</a><a href="#monitor">Baby monitor</a><a href="support.html">Support</a></nav>
+  <a class="get" href="https://apps.apple.com/app/id6760570046">Get the app</a>
+</div></header>
 
-        <div class="hero">
-            <h1>Extra Eyes</h1>
-            <p class="tagline">Play a favorite bedtime story and let gentle rain follow the last page. One iPhone or iPad is enough. For a live check-in from the next room, pair two devices as a private baby monitor.</p>
-            <a href="https://apps.apple.com/app/id6760570046" class="app-store-badge">Download free on the App Store</a>
-        </div>
-
-        <div class="features">
-            <div class="feature">
-                <div class="feature-icon" aria-hidden="true">&#x1F4D6;</div>
-                <div>
-                    <h2>Bedtime stories with Emma</h2>
-                    <p>Start with “Twinkle, Twinkle, Little Star.” Emma reads 85 English classics and nursery rhymes, including 12 free titles. Her readings come with the app, ready to play. Save your child’s favorites in a bedtime playlist.</p>
-                </div>
-            </div>
-            <div class="feature">
-                <div class="feature-icon" aria-hidden="true">&#x1F4F1;</div>
-                <div>
-                    <h2>Check in from the next room</h2>
-                    <p>With full access, use one device as the Camera and the other as the Viewer on the same local Wi-Fi or your own Personal Hotspot. See and hear the room, or use Talk to speak back. Use the monitor for short check-ins while you’re nearby and supervising.</p>
-                </div>
-            </div>
-            <div class="feature">
-                <div class="feature-icon" aria-hidden="true">&#x1F3B5;</div>
-                <div>
-                    <h2>Sleep sounds</h2>
-                    <p>Choose rain, ocean waves or white noise and set a sleep timer. All 38 built-in sounds play for free on one device.</p>
-                </div>
-            </div>
-            <div class="feature">
-                <div class="feature-icon" aria-hidden="true">&#x1F399;</div>
-                <div>
-                    <h2>A familiar voice at bedtime</h2>
-                    <p>With full access, record someone reading aloud and save it on that device for another night. On a supported device, the optional Voice Pack can also read a story you write in English in a family member’s voice.</p>
-                </div>
-            </div>
-            <div class="feature">
-                <div class="feature-icon" aria-hidden="true">&#x1F512;</div>
-                <div>
-                    <h2>Private live monitoring</h2>
-                    <p>Live video and audio travel directly between your paired devices, encrypted on the local network. Extra Eyes never records a live check-in. If you turn on cry or motion alerts, detection runs on the Camera.</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="pricing">
-            <h2>Lifetime Access</h2>
-            <div class="price">$9.99 in the US</div>
-            <p class="price-note">One purchase unlocks nearby monitoring, all 85 titles and the reading recorder. The App Store shows your local price.</p>
-            <p class="price-note">If you choose the optional 7-day trial during setup, it starts when you begin your first paired monitoring session. You can play the 12 free stories and 38 sounds without starting a trial.</p>
-            <p class="price-note">Requires iOS 26 or iPadOS 26 or later.</p>
-        </div>
-
-        <div class="footer">
-            <div>
-                <a href="privacy-policy.html">Privacy Policy</a>
-                <a href="terms-of-service.html">Terms of Service</a>
-                <a href="support.html">Support</a>
-            </div>
-            <div class="contact">
-                <a href="mailto:info.extraeyes@gmail.com">info.extraeyes@gmail.com</a>
-            </div>
-            <p style="margin-top: 16px;">&copy; 2026 Joey Tipton. All rights reserved.</p>
-        </div>
-
+<main id="main">
+  <section class="hero wrap" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="kicker"><span class="night-mark" aria-hidden="true"></span> For iPhone &amp; iPad</p>
+      <h1 id="hero-title">One more<br><em>story.</em></h1>
+      <p class="intro">Bedtime stories and sleep sounds for the end of the day. A private baby monitor for a peek from the next room.</p>
+      <div class="actions"><a class="store-badge" href="https://apps.apple.com/app/id6760570046"><img src="assets/app-store.svg" width="150" height="50" alt="Download on the App Store"></a><a class="textlink" href="#bedtime">Explore bedtime</a></div>
     </div>
+    <div class="cover"><img src="assets/story-night.webp" srcset="assets/story-night-small.webp 750w, assets/story-night.webp 1350w" sizes="(max-width: 760px) 94vw, 58vw" width="1350" height="900" fetchpriority="high" alt="A little paper fox reads an open book beneath a golden crescent moon."></div>
+  </section>
+  <div class="included"><ul class="wrap facts">
+    <li><strong>12</strong><span>free narrated stories</span></li><li><strong>38</strong><span>free sleep sounds</span></li><li><strong>1</strong><span>device to start</span></li>
+  </ul></div>
+  <section id="bedtime" class="library"><div class="wrap library-inner">
+    <div class="library-heading"><p class="kicker">Inside Extra Eyes</p><h2>Tonight’s bedtime.</h2></div>
+    <div class="scene-nav" aria-label="Explore app screens"><a href="#panel-stories" id="tab-stories">Stories</a><a href="#panel-playlist" id="tab-playlist">Playlists</a><a href="#panel-sounds" id="tab-sounds">Sounds</a></div>
+    <div class="scenes"><article class="scene scene-stories" id="panel-stories">
+  <div class="scene-copy"><h3>Let Emma read tonight.</h3><p>Start with “Twinkle, Twinkle, Little Star.” Emma’s readings come with the app, so a favorite rhyme is ready even in the guest room at Grandma’s.</p></div>
+  <div class="stage" aria-label="App preview"><div class="orbit" aria-hidden="true"></div><img class="screen" src="assets/stories.webp" width="564" height="1226" alt="The Extra Eyes story player showing The Contented Earthworms, narration, and playback controls." loading="lazy"></div>
+</article>
+<article class="scene scene-playlist" id="panel-playlist">
+  <div class="scene-copy"><h3>Leave room for an encore.</h3><p>Put favorites in the order your child asks for them. Choose a sleep sound to follow the last word, or save a family member’s reading with full access.</p></div>
+  <div class="stage" aria-label="App preview"><div class="orbit" aria-hidden="true"></div><img class="screen" src="assets/playlist.webp" width="564" height="1226" alt="The bedtime playlist with three stories in order and a Play playlist button." loading="lazy"></div>
+</article>
+<article class="scene scene-sounds" id="panel-sounds">
+  <div class="scene-copy"><h3>Let the rain take over.</h3><p>Pick raindrops on a window, ocean waves, or white noise. Set a sleep timer and let the room grow quiet.</p></div>
+  <div class="stage" aria-label="App preview"><div class="orbit" aria-hidden="true"></div><img class="screen" src="assets/sounds.webp" width="564" height="1226" alt="The sleep sound player with a sleep timer and choices including ocean waves, rain, and white noise." loading="lazy"></div>
+</article></div>
+  </div></section>
+  <section id="monitor" class="monitor"><div class="wrap monitor-grid">
+    <img class="house" src="assets/house.webp" width="1000" height="667" alt="Two rooms share a roof in a warmly lit paper house." loading="lazy">
+    <div><p class="kicker">Nearby baby monitor</p><h2>A peek from<br>the next room.</h2>
+    <p>Pair two nearby iPhones or iPads on the same Wi-Fi. One stays in the room as the Camera. Take the Viewer with you to see, listen, or speak back.</p>
+    <p>Live audio and video stay encrypted between your devices. Use it for short check-ins while you’re nearby and supervising.</p>
+    <a class="textlink" href="support.html#pairing">How to pair your devices</a></div>
+  </div></section>
+  <section class="access"><div class="wrap access-grid">
+    <div><p class="kicker">Download Extra Eyes</p><h2>Pick tonight’s<br><em>first story.</em></h2><a class="store-badge" href="https://apps.apple.com/app/id6760570046"><img src="assets/app-store.svg" width="150" height="50" alt="Download on the App Store"></a><p class="fine">Requires iOS 26 or iPadOS 26 or later.</p></div>
+    <div class="plans"><div><h3>Free to start</h3><p>Play 12 narrated stories and all 38 sleep sounds on one device.</p></div>
+      <div><h3>Lifetime Access</h3><p>One purchase unlocks all 85 titles, the reading recorder, and nearby monitoring. The App Store shows your local price.</p>
+      <p>You can choose a 7-day trial during setup. It starts with your first paired monitoring session.</p></div>
+    </div>
+  </div></section>
+</main>
+<script src="bedtime.js" defer></script>
+<footer><div class="wrap foot"><a href="./" class="brand" aria-label="Extra Eyes home"><img src="assets/owl.png" width="38" height="38" alt=""><span>Extra Eyes</span></a><nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy-policy.html">Privacy</a><a href="terms-of-service.html">Terms</a><a href="mailto:info.extraeyes@gmail.com">Contact</a></nav><small>© 2026 Joey Tipton</small></div></footer>
 </body>
 </html>
