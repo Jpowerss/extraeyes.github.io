@@ -1,6 +1,6 @@
 # Extra Eyes website
 
-Static site for GitHub Pages. There is no build step, no JavaScript and no analytics.
+Static site for extraeyes.app. Cloudflare publishes it from this repository, and GitHub Pages still publishes a copy until the move is finished (see [Publishing at extraeyes.app](#publishing-at-extraeyesapp)). There is no JavaScript and no analytics.
 
 ## What is here
 
@@ -8,11 +8,12 @@ Static site for GitHub Pages. There is no build step, no JavaScript and no analy
 | --- | --- |
 | `index.html` | Homepage |
 | `support.html`, `privacy-policy.html`, `terms-of-service.html` | Support and legal pages |
-| `404.html` | Shown for any missing address. Its `<base>` tag names the site path and must change if the site moves to its own domain. |
+| `404.html` | Shown for any missing address. Its `<base>` tag names the GitHub Pages path; the Cloudflare build changes it to `/`. |
 | `site.css` | The one stylesheet. Colors and type are set as tokens at the top. |
 | `assets/` | Published images and fonts, already resized and compressed |
-| `_source/` | Full-size masters, `build_assets.py` and `switch_to_2_2.py`. Not published. |
+| `_source/` | Full-size masters, `build_assets.py`, `switch_to_2_2.py` and `cloudflare-build.sh`. Not published. |
 | `docs/` | Working notes. Not published (see `_config.yml`). |
+| `wrangler.jsonc` | Cloudflare settings: the Worker's name and the folder it publishes. Not published. |
 
 The header and footer are written out in each of the five pages. A change to one needs the same change in the others.
 
@@ -50,9 +51,30 @@ The build gives the same bytes each time it runs, so a rebuild with unchanged ma
 
 `owl-1024.png` is the app's own 1024 px icon, and every icon size is made from it. The app screenshots (`stories.webp`, `playlist.webp`) are 564 px wide, which is slightly soft on 3x phones. Replace them when sharper screens exist.
 
-## What GitHub Pages publishes
+## Publishing at extraeyes.app
 
-Pages builds this repository with Jekyll. Jekyll skips any folder that starts with an underscore, and `_config.yml` also excludes `docs/` and this file. After a deploy, a request for anything under `/docs/` should return the 404 page.
+Cloudflare builds and publishes the site from this repository. A push to `main` goes live once Cloudflare's build finishes. A push to any other branch only makes a preview version, and extraeyes.app stays as it was.
+
+The settings, made once in the Cloudflare dashboard (Workers & Pages, Create application, Import a repository):
+
+| Setting | Value |
+| --- | --- |
+| Worker name | `extraeyes`, the same as `name` in `wrangler.jsonc`, or the build fails |
+| Build command | `sh _source/cloudflare-build.sh` |
+| Deploy command | `npx wrangler deploy` |
+| Custom domain | `extraeyes.app`, added in the Worker's Settings, Domains & Routes |
+
+Keep two Cloudflare extras switched off, since the site says it loads no trackers and uses no analytics: Email Address Obfuscation (extraeyes.app, Security, Settings) and Web Analytics (Manage site, Disable).
+
+To finish the move from GitHub Pages:
+
+1. Point the Extra Eyes support and privacy policy addresses in App Store Connect at extraeyes.app.
+2. Turn off GitHub Pages for this repository (Settings, Pages).
+3. Set `<base href="/">` in `404.html`, and delete the base-address lines at the end of `_source/cloudflare-build.sh`.
+
+## What gets published
+
+GitHub Pages builds this repository with Jekyll. Jekyll skips any folder that starts with an underscore, and `_config.yml` also excludes `docs/`, this file and `wrangler.jsonc`. `_source/cloudflare-build.sh` copies the same set into `dist/` for Cloudflare. After a deploy, a request for anything under `/docs/` should return the 404 page.
 
 ## Addresses that must stay stable
 

@@ -1,0 +1,13 @@
+// Cloudflare settings for extraeyes.app.
+// On every push to main, Workers Builds runs `sh _source/cloudflare-build.sh`, which copies the
+// published pages into dist, then `npx wrangler deploy`, which puts dist online.
+// The Worker in the Cloudflare dashboard must be named "extraeyes", the same as below.
+{
+  "name": "extraeyes",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    // Any missing address gets 404.html, with a 404 status.
+    "not_found_handling": "404-page"
+  }
+}
